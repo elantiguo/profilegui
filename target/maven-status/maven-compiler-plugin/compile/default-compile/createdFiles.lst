@@ -1,0 +1,15 @@
+com\elanti\profilegui\gui\SkinGui.class
+com\elanti\profilegui\listeners\InventoryListener.class
+com\elanti\profilegui\animation\AnimationManager.class
+com\elanti\profilegui\utils\MojangSkinFetcher$SkinData.class
+com\elanti\profilegui\animation\AnimationManager$AnimationConfig.class
+com\elanti\profilegui\ProfileGuiPlugin.class
+com\elanti\profilegui\utils\SkinsRestorerIntegration.class
+com\elanti\profilegui\gui\PlayerProfileGui.class
+com\elanti\profilegui\ProfileGuiPlugin$1.class
+com\elanti\profilegui\commands\PlayerProfileCommand.class
+com\elanti\profilegui\utils\MojangSkinFetcher.class
+com\elanti\profilegui\utils\PlaceholderAPIIntegration.class
+com\elanti\profilegui\gui\SlotConfig.class
+com\elanti\profilegui\gui\GuiManager.class
+com\elanti\profilegui\animation\AnimationManager$1.class

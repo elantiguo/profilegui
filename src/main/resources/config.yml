@@ -1,0 +1,350 @@
+# ProfileGUI Configuration File
+# Version: 1.0.0
+# Archivo de configuración del plugin ProfileGUI
+# Hecho por ElAnti ❤️
+
+# Configuración de la GUI
+gui:
+  # Título de la GUI del inventario
+  title: "&6&lSkin de %player%"
+  # Tamaño del inventario (debe ser múltiplo de 9, entre 9-54)
+  size: 27
+  # Material usado para los items de fondo
+  background-material: "GRAY_STAINED_GLASS_PANE"
+  # Nombre personalizado para los items de fondo
+  background-name: "&7"
+
+# Configuración de la GUI de Perfil
+profile-gui:
+  # Título de la GUI del perfil
+  title: "&6&lPerfil de %player%"
+  # Tamaño del inventario del perfil (debe ser múltiplo de 9, entre 9-54)
+  size: 54
+  # Material usado para los items de fondo
+  background-material: "BLACK_STAINED_GLASS_PANE"
+  # Nombre personalizado para los items de fondo
+  background-name: "&7"
+  
+  # Configuración de slots del menú
+  slots:
+    # Slot 0 - Jugadores Matados
+    37:
+      titulo: "&c&lJugadores Matados"
+      lore:
+        - "&7Muertes: &e%statistic_player_kills%"
+        - "&7PvP Kills: &e%statistic_player_kills%"
+      item: "DIAMOND_SWORD"
+      enabled: true
+    
+    # Slot 1 - Vida
+    38:
+      titulo: "&c&lVida"
+      lore:
+        - "&7Vida: &e%player_health%&7/20"
+        - "&7Corazones: &e%player_health%&7/20"
+      item: "RED_DYE"
+      enabled: true
+    
+    # Slot 2 - Comida
+    12:
+      titulo: "&6&lComida"
+      lore:
+        - "&7Comida: &e%player_food_level%&7/20"
+        - "&7Hambre: &e%player_food_level%&7/20"
+      item: "BREAD"
+      enabled: true
+    
+    # Slot 3 - Experiencia
+    13:
+      titulo: "&b&lExperiencia"
+      lore:
+        - "&7Nivel: &e%player_level%"
+        - "&7Exp: &e%player_exp%&7%"
+      item: "EXPERIENCE_BOTTLE"
+      enabled: true
+    
+    # Slot 4 - Mundo
+    14:
+      titulo: "&a&lMundo"
+      lore:
+        - "&7Mundo: &e%player_world%"
+        - "&7Dimensión: &e%player_world%"
+      item: "GRASS_BLOCK"
+      enabled: true
+    
+    # Slot 5 - Modo de Juego
+    42:
+      titulo: "&e&lModo de Juego"
+      lore:
+        - "&7Modo: &e%player_gamemode%"
+        - "&7Game Mode: &e%player_gamemode%"
+      item: "DIAMOND_SWORD"
+      enabled: true
+    
+    # Slot 6 - Balance
+    43:
+      titulo: "&6&lBalance"
+      lore:
+        - "&7Balance: &e%vault_eco_balance_formatted%"
+        - "&7Dinero: &e%vault_eco_balance_formatted%"
+      item: "GOLD_INGOT"
+      enabled: true
+    
+    # Slot 7 - Muertes
+    19:
+      titulo: "&4&lMuertes"
+      lore:
+        - "&7Muertes: &e%statistic_deaths%"
+        - "&7Veces Muerto: &e%statistic_deaths%"
+      item: "SKELETON_SKULL"
+      enabled: true
+    
+    # Slot 8 - Mobs Matados
+    20:
+      titulo: "&5&lMobs Matados"
+      lore:
+        - "&7Mobs Matados: &e%statistic_mob_kills%"
+        - "&7Mobs Derrotados: &e%statistic_mob_kills%"
+      item: "IRON_SWORD"
+      enabled: true
+    
+    # Slot 9 - Animales Criados
+    21:
+      titulo: "&a&lAnimales Criados"
+      lore:
+        - "&7Animales Criados: &e%statistic_animals_bred%"
+        - "&7Crianza: &e%statistic_animals_bred%"
+      item: "WHEAT"
+      enabled: true
+    
+    # Slot 10 - Peces Pescaos
+    23:
+      titulo: "&9&lPeces Pescaos"
+      lore:
+        - "&7Peces Pescaos: &e%statistic_fish_caught%"
+        - "&7Pesca: &e%statistic_fish_caught%"
+      item: "FISHING_ROD"
+      enabled: true
+    
+    # Slot 11 - Ubicación
+    24:
+      titulo: "&b&lUbicación"
+      lore:
+        - "&7X: &e%player_x%"
+        - "&7Y: &e%player_y%"
+        - "&7Z: &e%player_z%"
+      item: "COMPASS"
+      enabled: true
+    
+    # Slot 12 - Tiempo Jugado
+    25:
+      titulo: "&d&lTiempo Jugado"
+      lore:
+        - "&7Tiempo: &e%statistic_play_one_minute%"
+        - "&7Jugado: &e%statistic_play_one_minute%"
+      item: "CLOCK"
+      enabled: true
+    
+    # Slot 13 - Hora Actual
+    30:
+      titulo: "&6&lHora Actual"
+      lore:
+        - "&7Hora: &e%player_world_time%"
+        - "&7Tiempo del Mundo: &e%player_world_time%"
+      item: "CLOCK"
+      enabled: true
+    
+    # Slot 14 - Clima
+    32:
+      titulo: "&e&lClima"
+      lore:
+        - "&7Clima: &e%player_world_weather%"
+        - "&7Tiempo: &e%player_world_weather%"
+      item: "SUNFLOWER"
+      enabled: true
+    
+    # Slot 22 - Cabeza del Jugador (Centro del menú)
+    22:
+      titulo: "&6&lPerfil de %player_name%"
+      lore:
+        - "&7═══════════════════════"
+        - "&e&lInformación del Jugador"
+        - "&7"
+        - "&7Nombre: &f%player_name%"
+        - "&7UUID: &f%player_uuid%"
+        - "&7Vida: &c%player_health%&7/20"
+        - "&7Hambre: &6%player_food_level%&7/20"
+        - "&7Nivel: &b%player_level%"
+        - "&7Exp: &b%player_exp%&7%"
+        - "&7"
+        - "&7═══════════════════════"
+        - "&e&lEstadísticas"
+        - "&7"
+        - "&7Jugadores Matados: &e%statistic_player_kills%"
+        - "&7Muertes: &c%statistic_deaths%"
+        - "&7Mobs Matados: &5%statistic_mob_kills%"
+        - "&7Animales Criados: &a%statistic_animals_bred%"
+        - "&7Peces Pescaos: &9%statistic_fish_caught%"
+        - "&7"
+        - "&7═══════════════════════"
+        - "&e&lInformación del Mundo"
+        - "&7"
+        - "&7Mundo: &a%player_world%"
+        - "&7Ubicación: &b%player_x%, %player_y%, %player_z%"
+        - "&7Tiempo Jugado: &d%statistic_play_one_minute%"
+        - "&7Hora Actual: &6%player_world_time%"
+        - "&7Clima: &e%player_world_weather%"
+        - "&7"
+        - "&a&l¡Haz clic para ver el perfil detallado!"
+      item: "PLAYER_HEAD"
+      enabled: true
+
+# Configuración de placeholders para slots
+
+
+# Mensajes
+messages:
+  # Mensajes enviados a los jugadores
+  player-not-found: "&c¡Jugador &e%player% &cno encontrado!"
+  skin-not-available: "&c¡Skin de &e%player% &cno disponible!"
+  skin-loading: "&aCargando skin de &e%player%&a..."
+  skin-loaded: "&a¡Skin cargada exitosamente!"
+  no-permission: "&c¡No tienes permisos para usar este comando!"
+  invalid-usage: "&cUso: /profilegui <jugador>"
+  invalid-usage-profile: "&cUso: /playerprofile <jugador>"
+  profile-loading: "&aCargando perfil de &e%player%&a..."
+  api-error: "&cError al obtener datos de la skin. Inténtalo de nuevo más tarde."
+  
+  # Mensajes de Seguridad de la GUI
+  cannot-move-items: "&c¡No puedes mover items en esta GUI!"
+  cannot-take-items: "&c¡No puedes tomar items de esta GUI!"
+  cannot-drag-items: "&c¡No puedes arrastrar items en esta GUI!"
+  
+  # Mensajes de consola
+  console-cannot-use: "&c¡Este comando solo puede ser usado por jugadores!"
+  plugin-enabled: "&a¡ProfileGUI ha sido habilitado exitosamente!"
+  plugin-disabled: "&c¡ProfileGUI ha sido deshabilitado!"
+
+# Configuración de la API
+api:
+  # Timeout para requests de API en segundos
+  timeout: 10
+  # Máximo de intentos para requests fallidos
+  max-retries: 3
+  # Delay entre reintentos en milisegundos
+  retry-delay: 1000
+
+# Configuración de Animaciones
+animations:
+  # Habilitar/deshabilitar animaciones
+  enabled: true
+  
+  # Configuración de animaciones personalizadas
+  animations:
+    # Animación de cristales arcoíris
+    rainbow-crystals:
+      enabled: true
+      # Intervalo en ticks (20 ticks = 1 segundo)
+      interval: 10
+      # Materiales que se alternarán
+      materials:
+        - "RED_STAINED_GLASS_PANE"
+        - "ORANGE_STAINED_GLASS_PANE"
+        - "YELLOW_STAINED_GLASS_PANE"
+        - "LIME_STAINED_GLASS_PANE"
+        - "GREEN_STAINED_GLASS_PANE"
+        - "CYAN_STAINED_GLASS_PANE"
+        - "LIGHT_BLUE_STAINED_GLASS_PANE"
+        - "BLUE_STAINED_GLASS_PANE"
+        - "PURPLE_STAINED_GLASS_PANE"
+        - "MAGENTA_STAINED_GLASS_PANE"
+        - "PINK_STAINED_GLASS_PANE"
+      # Nombres que se alternarán (opcional)
+
+      # Lore personalizado (opcional)
+      lore:
+        - "&7Cristal animado"
+        - "&7Cambia de color automáticamente"
+      # Slots donde se aplicará la animación (solo slots de fondo)
+      slots:
+        - 0
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 17
+        - 18
+        - 26
+        - 27
+        - 35
+        - 36
+        - 44
+        - 45
+        - 46
+        - 47
+        - 48
+        - 50
+        - 51
+        - 52
+        - 53
+    
+    # Animación de cristales brillantes
+    shiny-crystals:
+      enabled: true
+      interval: 15
+      materials:
+        - "GLASS_PANE"
+        - "WHITE_STAINED_GLASS_PANE"
+        - "LIGHT_GRAY_STAINED_GLASS_PANE"
+        - "GRAY_STAINED_GLASS_PANE"
+      display-names:
+        - "&f&lCristal Brillante"
+        - "&f&lCristal Blanco"
+        - "&7&lCristal Gris Claro"
+        - "&8&lCristal Gris"
+      lore:
+        - "&7Cristal con efecto brillante"
+        - "&7Pulso de luz suave"
+      slots:
+        - 0
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+    
+    # Animación de cristales de fuego
+    fire-crystals:
+      enabled: false
+      interval: 5
+      materials:
+        - "RED_STAINED_GLASS_PANE"
+        - "ORANGE_STAINED_GLASS_PANE"
+        - "YELLOW_STAINED_GLASS_PANE"
+        - "RED_STAINED_GLASS_PANE"
+      lore:
+        - "&c&lCristal de Fuego"
+        - "&7Efecto de llamas ardientes"
+      slots:
+        - 9
+        - 17
+        - 18
+        - 26
+        - 27
+        - 35
+        - 36
+
+# Configuración de Debug
+debug:
+  # Activar logs de debug
+  enabled: true
+  # Log de requests y respuestas de API
+  log-api-calls: false

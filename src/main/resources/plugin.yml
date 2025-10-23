@@ -1,0 +1,23 @@
+name: ProfileGUI
+version: 1.0.0
+main: com.elanti.profilegui.ProfileGuiPlugin
+api-version: 1.21
+author: ElAnti
+description: A professional plugin for Paper that displays player profiles in a custom GUI
+website: https://github.com/ElAnti/ProfileGUI
+softdepend: [SkinsRestorer, PlaceholderAPI]
+
+commands:
+  playerprofile:
+    description: Opens a GUI showing detailed player profile and statistics or reloads the configuration
+    usage: /playerprofile <player> | /playerprofile reload
+    permission: profilegui.profile.use
+    permission-message: "&cYou don't have permission to use this command!"
+
+permissions:
+  profilegui.profile.use:
+    description: Allows the player to use the /playerprofile command
+    default: op
+  profilegui.reload:
+    description: Allows the player to reload the plugin configuration
+    default: op
